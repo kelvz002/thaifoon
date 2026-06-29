@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About ThaiFoon by Warinda</title>
+<meta name="description" content="Discover the story, authentic flavors, and warm hospitality behind ThaiFoon.">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="ThaiFoon story, Warinda, Thai restaurant">
+<link rel="canonical" href="http://localhost:8080/about.php">
+<link rel="alternate" hreflang="en" href="http://localhost:8080/about.php">
+<link rel="alternate" hreflang="ar" href="http://localhost:8080/about.php?lang=ar">
+<link rel="alternate" hreflang="x-default" href="http://localhost:8080/about.php">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ThaiFoon by Warinda">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="The Thai Taste of Warinda">
+<meta property="og:description" content="Fresh ingredients, bold flavors, and warm hospitality.">
+<meta property="og:url" content="http://localhost:8080/about.php">
+<meta property="og:image" content="http://localhost:8080/assets/images/logo/thaifoon-logo.png">
+<meta property="og:image:alt" content="The Thai Taste of Warinda">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Thai Taste of Warinda">
+<meta name="twitter:description" content="Fresh ingredients, bold flavors, and warm hospitality.">
+<meta name="twitter:image" content="http://localhost:8080/assets/images/logo/thaifoon-logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","@id":"http://localhost:8080/#restaurant","name":"ThaiFoon by Warinda","url":"http://localhost:8080/","logo":"http://localhost:8080/assets/images/logo/thaifoon-logo.png","image":"http://localhost:8080/assets/images/logo/thaifoon-logo.png","description":"Fresh Thai noodles, bold flavors, and warm hospitality—made your way.","telephone":"+974 4000 1234","email":"hello@thaifoon.com","servesCuisine":["Thai","Noodles","Asian"],"priceRange":"$$","menu":"http://localhost:8080/menu.php","address":{"@type":"PostalAddress","streetAddress":"","addressLocality":"Dubai","addressCountry":"AE"},"areaServed":"UAE","potentialAction":{"@type":"OrderAction","target":"http://localhost:8080/menu.php"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"http://localhost:8080/"},{"@type":"ListItem","position":2,"name":"About Us","item":"http://localhost:8080/about.php"}]}</script>
+    <link rel="icon" href="http://localhost:8080/uploads/settings/6ab86f157c61738bcfb2676b1421ab1a.png">    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="http://localhost:8080/assets/css/style.css?v=1782646544-225552">
+    <style id="typography-settings">:root{--font-heading-family:Playfair Display, Georgia, serif;--font-body-family:Poppins, Arial, sans-serif;--font-nav-family:Poppins, Arial, sans-serif;--font-button-family:Poppins, Arial, sans-serif;--line-height-heading:1.1;--line-height-body:1.6;--line-height-button:1.2;--font-weight-heading:700;--font-weight-body:400;--font-weight-nav:600;--font-weight-button:700;--letter-spacing-heading:0.03px;--letter-spacing-body:0.03px;--letter-spacing-nav:0.03px;--letter-spacing-button:0.03px;--font-h1-desktop:clamp(3.2rem,5vw,4.8rem);--font-h1-tablet:2.5rem;--font-h1-mobile:clamp(2.55rem,11vw,3.65rem);--font-h2-desktop:24px;--font-h2-tablet:clamp(1.65rem,4vw,2.2rem);--font-h2-mobile:clamp(1.55rem,7vw,2.05rem);--font-h3-desktop:1.05rem;--font-h3-tablet:1rem;--font-h3-mobile:0.95rem;--font-h4-desktop:0.9rem;--font-h4-tablet:0.86rem;--font-h4-mobile:0.82rem;--font-h5-desktop:0.78rem;--font-h5-tablet:0.74rem;--font-h5-mobile:0.7rem;--font-body-desktop:14px;--font-body-tablet:0.78rem;--font-body-mobile:0.74rem;--font-small-desktop:0.62rem;--font-small-tablet:0.59rem;--font-small-mobile:0.56rem;--font-nav-desktop:0.77rem;--font-nav-tablet:0.82rem;--font-nav-mobile:0.82rem;--font-button-desktop:0.7rem;--font-button-tablet:0.68rem;--font-button-mobile:0.66rem;--font-accent-desktop:0.72rem;--font-accent-tablet:0.68rem;--font-accent-mobile:0.64rem;--font-badge-desktop:0.56rem;--font-badge-tablet:0.52rem;--font-badge-mobile:0.48rem;--font-form-desktop:0.67rem;--font-form-tablet:0.65rem;--font-form-mobile:0.63rem;--home-hero-title-desktop:var(--font-h1-desktop);--home-hero-title-mobile:var(--font-h1-mobile);--home-hero-body-desktop:var(--font-body-desktop);--home-hero-body-mobile:var(--font-body-mobile);--home-section-title-desktop:var(--font-h2-desktop);--home-section-title-mobile:var(--font-h2-mobile);}</style>
+        </head>
+<body class="is-ltr page-about">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="announcement"><a href="http://localhost:8080/menu.php"><span aria-hidden="true">♨</span> Fresh Thai. Fast Delivery. Order Now! <span aria-hidden="true">›</span></a></div>
+<header class="site-header" data-site-header>
+    <div class="container header-inner">
+        <a class="brand" href="http://localhost:8080/index.php" aria-label="ThaiFoon by Warinda">
+            <img src="http://localhost:8080/assets/images/logo/thaifoon-logo.png" alt="ThaiFoon by Warinda">
+        </a>
+
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation" data-primary-nav>
+                            <a class="desktop-nav-item" href="/index.php"  >Home</a>
+                            <a class="desktop-nav-item" href="/menu.php"  >Menu</a>
+                            <a class="desktop-nav-item" href="/noodle-bar.php"  >Noodle Bar</a>
+                            <a class="desktop-nav-item" href="/branches.php"  >Branches</a>
+                            <a class="desktop-nav-item" href="/offers.php"  >Offers</a>
+                            <a class="desktop-nav-item is-active" href="/about.php" aria-current="page" >About</a>
+                            <a class="desktop-nav-item" href="/contact.php"  >Contact</a>
+                                        <a class="mobile-nav-item" href="/index.php"  >Home</a>
+                            <a class="mobile-nav-item" href="/menu.php"  >Menu</a>
+                            <a class="mobile-nav-item" href="/noodle-bar.php"  >Noodle Bar</a>
+                            <a class="mobile-nav-item" href="/branches.php"  >Branches</a>
+                            <a class="mobile-nav-item" href="/offers.php"  >Offers</a>
+                            <a class="mobile-nav-item is-active" href="/about.php" aria-current="page" >About</a>
+                            <a class="mobile-nav-item" href="/contact.php"  >Contact</a>
+                        <div class="mobile-nav-language" aria-label="Language"><a class="is-current" href="/about.php?qa=numbering-fixed&amp;lang=en">EN</a><span>|</span><a class="" href="/about.php?qa=numbering-fixed&amp;lang=ar">AR</a></div>        </nav>
+
+        <div class="header-actions">
+            <div class="language-switch" aria-label="Language"><a class="is-current" href="/about.php?qa=numbering-fixed&amp;lang=en">EN</a><span>|</span><a class="" href="/about.php?qa=numbering-fixed&amp;lang=ar">AR</a></div>                        <a class="button button-small header-cta" href="http://localhost:8080/menu.php" aria-label="Order Now">
+                <svg class="header-bag-icon" aria-hidden="true" viewBox="0 0 32 32" focusable="false">
+                    <path d="M9 11.5h14l1.4 14.2a2.3 2.3 0 0 1-2.3 2.5H9.9a2.3 2.3 0 0 1-2.3-2.5L9 11.5Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                    <path d="M12.3 12v-1.7a3.7 3.7 0 0 1 7.4 0V12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                    <circle cx="12.2" cy="17" r="1" fill="currentColor"/>
+                    <circle cx="19.8" cy="17" r="1" fill="currentColor"/>
+                </svg>
+                <span class="header-cta-label">Order Now</span>
+                <b class="header-cart-badge">2</b>            </a>
+                        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu" data-menu-toggle>
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <a class="mobile-bag-link" href="http://localhost:8080/menu.php" aria-label="Order Now">
+            <svg class="mobile-bag-icon" aria-hidden="true" viewBox="0 0 32 32" focusable="false">
+                <path d="M9 11.5h14l1.4 14.2a2.3 2.3 0 0 1-2.3 2.5H9.9a2.3 2.3 0 0 1-2.3-2.5L9 11.5Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M12.3 12v-1.7a3.7 3.7 0 0 1 7.4 0V12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="12.2" cy="17" r="1" fill="currentColor"/>
+                <circle cx="19.8" cy="17" r="1" fill="currentColor"/>
+            </svg>
+            <b>2</b>        </a>    </div>
+</header>
+<button class="mobile-menu-overlay" type="button" aria-label="Close menu" data-menu-overlay></button>
+<main id="main-content">
+<main class="about-page">
+            <section class="about-hero about-section">
+            <div class="about-hero-copy">
+                <h1>The Thai Taste of Warinda</h1>
+                <div class="about-lotus-divider" aria-hidden="true"><span></span><b>♧</b><span></span></div>
+                <h2>Our story.</h2>
+                <p>Fresh ingredients, authentic flavors, and warm hospitality.</p>
+                <a class="about-button" href="#story">Explore Our Story <span>→</span></a>
+            </div>
+            <div class="about-hero-media">
+                <picture><img src="http://localhost:8080/uploads/page-sections/c250679b7bede2da7bb340e09180c5c3.webp" alt="The Thai Taste of Warinda" class="about-hero-image" loading="lazy"></picture>            </div>
+        </section>
+    
+            <section class="about-story about-section" id="about-story">
+            <div class="container about-story-card">
+                <div class="about-story-image"><picture><img src="http://localhost:8080/uploads/page-sections/6b66b43ddced2d2267af4ebb8434f51a.webp" alt="The Story Behind ThaiFoon" class="about-story-photo" loading="lazy"></picture></div>
+                <div class="about-story-copy">
+                    <span class="about-section-icon" aria-hidden="true">♧</span>
+                    <h2>The Story Behind ThaiFoon</h2>
+                    <div class="about-body-copy">ThaiFoon by Warinda was created to make fresh, flavorful Thai food welcoming and easy to enjoy.</div>
+                    <strong class="about-signature">Warinda</strong>
+                    <small>Founder & Head Chef</small>
+                </div>
+            </div>
+        </section>
+    
+            <section class="about-feature-section about-section">
+            <div class="container">
+                <div class="about-section-heading">
+                    <div class="about-lotus-divider" aria-hidden="true"><span></span><b>♧</b><span></span></div>
+                    <h2>Fresh Thai Food, Every Day</h2>
+                    <p>Fresh ingredients, authentic flavor, and food made your way.</p>
+                </div>
+                <div class="about-feature-grid">
+                                            <article>
+                            <span class="about-feature-icon" aria-hidden="true">♧</span>
+                            <h3>Fresh Ingredients</h3>
+                            <p>We use the finest, quality ingredients every day.</p>
+                        </article>
+                                            <article>
+                            <span class="about-feature-icon" aria-hidden="true">♧</span>
+                            <h3>Authentic Flavors</h3>
+                            <p>Bringing you the true taste of Thai cuisine.</p>
+                        </article>
+                                            <article>
+                            <span class="about-feature-icon" aria-hidden="true">♧</span>
+                            <h3>Customizable</h3>
+                            <p>Build your bowl your way with our Noodle Bar.</p>
+                        </article>
+                                            <article>
+                            <span class="about-feature-icon" aria-hidden="true">♧</span>
+                            <h3>Made with Love</h3>
+                            <p>Every dish is crafted with passion and warm hospitality.</p>
+                        </article>
+                                    </div>
+            </div>
+        </section>
+    
+            <section class="about-promise about-section">
+            <div class="container about-promise-card">
+                <div class="about-promise-image"><div class="about-promise-photo about-image-fallback" aria-hidden="true"><span>TF</span></div></div>
+                <div class="about-promise-copy">
+                    <h2>Our Promise</h2>
+                    <p>To deliver delicious Thai food, excellent service, and a memorable experience—every time.</p>
+                    <div class="about-promise-points">
+                                                    <span>♧ Quality You Can Taste</span>
+                                                    <span>♧ Hygienic &amp; Safe</span>
+                                                    <span>♧ Fast &amp; Friendly Service</span>
+                                            </div>
+                </div>
+            </div>
+        </section>
+    
+            <section class="about-noodle about-section">
+            <div class="container">
+                <div class="about-section-heading">
+                    <h2>The Noodle Bar Experience</h2>
+                    <p>Build your perfect bowl in four easy steps.</p>
+                </div>
+                <div class="about-noodle-layout">
+                    <div class="about-noodle-steps">
+                                                    <article>
+                                <b>1</b>
+                                <span class="about-step-icon" aria-hidden="true"></span>
+                                <h3>Choose Your Noodle</h3>
+                                <p>Rice noodles, egg noodles, glass noodles, and more.</p>
+                            </article>
+                                                    <article>
+                                <b>2</b>
+                                <span class="about-step-icon" aria-hidden="true"></span>
+                                <h3>Choose Your Protein</h3>
+                                <p>Shrimp, chicken, beef, tofu, and more.</p>
+                            </article>
+                                                    <article>
+                                <b>3</b>
+                                <span class="about-step-icon" aria-hidden="true"></span>
+                                <h3>Choose Sauce or Soup</h3>
+                                <p>Pad Thai, Tom Yum, green curry, and more.</p>
+                            </article>
+                                                    <article>
+                                <b>4</b>
+                                <span class="about-step-icon" aria-hidden="true"></span>
+                                <h3>Choose Spice Level</h3>
+                                <p>Mild, medium, hot, or Thai hot.</p>
+                            </article>
+                                            </div>
+                    <div class="about-noodle-image"><picture><img src="http://localhost:8080/uploads/page-sections/6b4fb34c2c24f4427b9c7d463421dca9.webp" alt="The Noodle Bar Experience" class="about-noodle-photo" loading="lazy"></picture></div>
+                </div>
+                <div class="about-noodle-action">
+                    <a class="about-button" href="noodle-bar.php">
+                        Build Your Bowl <span>→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    
+            <section class="about-hospitality about-section">
+            <div class="container about-hospitality-layout">
+                <div class="about-hospitality-copy">
+                    <h2>Warm Thai Hospitality</h2>
+                    <p>Our team is here to welcome you with a smile.</p>
+                    <blockquote>“Good food brings people together. Great service makes it memorable.”</blockquote>
+                </div>
+                <div class="about-hospitality-image"><picture><img src="http://localhost:8080/uploads/page-sections/7e464658c4b7e03b45513bf432385cea.webp" alt="Warm Thai Hospitality" class="about-hospitality-photo" loading="lazy"></picture></div>
+            </div>
+        </section>
+    
+            <section class="about-inside about-section">
+            <div class="container">
+                <div class="about-section-heading">
+                    <div class="about-lotus-divider" aria-hidden="true"><span></span><b>✦</b><span></span></div>
+                    <h2>Inside ThaiFoon</h2>
+                    <p>Warm spaces, freshly made dishes, and a team happy to serve you.</p>
+                </div>
+                <div class="about-inside-grid">
+                                            <article>
+                            <div class="about-inside-image">
+                                <span>TF</span>                            </div>
+                            <h3>Comfortable Spaces</h3>
+                        </article>
+                                            <article>
+                            <div class="about-inside-image">
+                                <span>TF</span>                            </div>
+                            <h3>Fast &amp; Friendly Service</h3>
+                        </article>
+                                            <article>
+                            <div class="about-inside-image">
+                                <span>TF</span>                            </div>
+                            <h3>Freshly Made Dishes</h3>
+                        </article>
+                                            <article>
+                            <div class="about-inside-image">
+                                <span>TF</span>                            </div>
+                            <h3>Our Happy Team</h3>
+                        </article>
+                                    </div>
+            </div>
+        </section>
+    
+            <section class="about-stats about-section">
+            <div class="container about-stats-card">
+                                    <article>
+                        <span aria-hidden="true">✦</span>
+                        <strong>10+</strong>
+                        <p>Branches Across Qatar</p>
+                    </article>
+                                    <article>
+                        <span aria-hidden="true">✦</span>
+                        <strong>100K+</strong>
+                        <p>Happy Customers</p>
+                    </article>
+                                    <article>
+                        <span aria-hidden="true">✦</span>
+                        <strong>200+</strong>
+                        <p>Delicious Dishes</p>
+                    </article>
+                                    <article>
+                        <span aria-hidden="true">✦</span>
+                        <strong>5+</strong>
+                        <p>Years of Experience</p>
+                    </article>
+                            </div>
+        </section>
+    
+            <section class="about-cta about-section">
+            <div class="container about-cta-card">
+                <div>
+                    <span aria-hidden="true">♨</span>
+                    <div>
+                        <h2>Ready to Experience ThaiFoon?</h2>
+                        <p>Order online, visit your nearest branch, or explore our Thai Noodle Bar.</p>
+                    </div>
+                </div>
+                <a class="about-button about-order-button" href="menu.php">Order Now <span>→</span></a>
+            </div>
+        </section>
+    </main>
+</main>
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <section class="footer-about">
+            <a class="footer-brand" href="http://localhost:8080/index.php"><img src="http://localhost:8080/assets/images/logo/thaifoon-logo.png" alt="ThaiFoon by Warinda"></a>
+            <p>Fresh Thai noodles, bold flavors, and warm hospitality—made your way.</p>
+            <div class="footer-socials"></div>
+        </section>
+        <section><h4>Quick Links</h4><a href="/index.php" >Home</a><a href="/menu.php" >Menu</a><a href="/noodle-bar.php" >Noodle Bar</a><a href="/branches.php" >Branches</a><a href="/offers.php" >Offers</a><a href="/about.php" >About</a><a href="/contact.php" >Contact</a></section>
+        <section><h4>Menu</h4><a href="/menu.php?category=noodle-bar" >Noodle Bar</a><a href="/menu.php?category=rice-dishes" >Rice Dishes</a><a href="/menu.php?category=thaifoon-specials" >ThaiFoon Specials</a><a href="/menu.php?category=healthy-bites" >Healthy Bites</a><a href="/menu.php?category=appetizers" >Appetizers</a><a href="/menu.php?category=kids-meal" >Kids Meal</a><a href="/menu.php?category=desserts" >Desserts</a><a href="/menu.php?category=drinks" >Drinks</a></section>
+        <section><h4>Our Branches</h4><a href="http://localhost:8080/branches.php#branch-1">Thaifoon by Warinda</a><a href="http://localhost:8080/branches.php#branch-2">Thaifoon Restaurant</a><a href="http://localhost:8080/branches.php#branch-3">Thaifoon By Warinda</a><a class="footer-highlight" href="http://localhost:8080/branches.php">View All Branches →</a></section>
+        <section><h4>Delivery Partners</h4><div class="delivery-links"><span>Talabat</span><span>Careem</span><span>Noon</span><span>Keeta</span><span>Deliveroo</span></div></section>
+        <section class="footer-contact"><h4>Contact Us</h4><a href="tel:+974 4000 1234"><span aria-hidden="true">☎</span>+974 4000 1234</a><a href="mailto:hello@thaifoon.com"><span aria-hidden="true">✉</span>hello@thaifoon.com</a><a href="https://wa.me/97470005678" target="_blank" rel="noopener"><span aria-hidden="true">WA</span>+974 7000 5678</a></section>
+    </div>
+    <div class="container footer-bottom"><p>© ThaiFoon by Warinda. All rights reserved.</p><div><a href="/privacy-policy.php" >Privacy Policy</a><a href="/terms-conditions.php" >Terms &amp; Conditions</a></div></div>
+</footer>
+<script src="http://localhost:8080/assets/js/main.js?v=1782564398-17569" defer></script>
+</body>
+</html>
